@@ -1,0 +1,44 @@
+# Environment dependencies
+#
+# The project targets Python 3.10 or newer. Only three 
+# third-party packages are needed; the standard library
+# covers file handling, JSON, CSV and path management.
+#
+# 1. NumPy (>= 1.24)
+#    - Loads the binary MNIST subset from data/mnist_binary_subset.npz.
+#    - Draws the fixed Gaussian noise realisations at sigma = 0.15 and 0.30,
+#      builds the normalised Gaussian kernel, and implements the Gaussian and
+#      Sobel filters in code/filters.py.
+#    - Computes the mean squared error over all 1,000 test images in
+#      code/evaluate.py.
+#
+# 2. PyTorch (>= 2.0; a CPU-only build is sufficient)
+#    - Supplies the VAE module (torch.nn), the reparameterisation sampling,
+#      the Bernoulli pixel loss, the Adam optimiser, and the training and
+#      validation loops in code/train.py.
+#    - Reads and writes the trained checkpoints under checkpoints/.
+#    - All submitted results were produced on CPU; no GPU or CUDA toolkit is
+#      required.
+#
+# 3. Matplotlib (>= 3.7)
+#    - Renders every figure required by the assignment: the training curves,
+#      the eight-image comparison grids, the Sobel magnitude maps, the failure
+#      case, the 16 prior-generated probability images, the seven-step latent
+#      interpolation, and the eight-row MSE table.
+#
+# Installation
+# ------------
+# python -m pip install -r "environment dependencies.txt"
+#
+# Reproducibility notes
+# ---------------------
+# - The random seed is stored in configuration/training.json (seed = 4186).
+#   It fixes training, noise generation and prior sampling (seed + 1).
+# - The submitted run was produced without pinned minor versions; exact
+#   versions can be added below if stricter reproducibility is required.
+#
+# pip -r reads only the uncommented package specifications below:
+
+numpy>=1.24
+torch>=2.0
+matplotlib>=3.7

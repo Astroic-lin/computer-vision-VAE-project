@@ -1,0 +1,8 @@
+# Normalise line endings for text files across platforms.
+* text=auto eol=lf
+
+# Keep binary deliverables byte-for-byte identical.
+*.png binary
+*.pdf binary
+*.pt binary
+*.npz binary
