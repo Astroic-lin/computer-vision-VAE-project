@@ -1,4 +1,4 @@
-"""Run the CS4186 experiment from the supplied clean MNIST subset.
+"""Run the experiment from the supplied clean MNIST subset.
 
 One call trains a fresh VAE, regenerates the seeded noise, and produces the
 full result table and figure set. The model and noise are fixed afterwards so
