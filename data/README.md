@@ -2,7 +2,7 @@
 
 ## Overview
 
-This directory holds the binary MNIST subset used by the CS4186 integrated project and the record of how it was built. The VAE is trained on the clean binary images only; labels are never used as training targets.
+This directory holds the binary MNIST subset used by the project and the record of how it was built. The VAE is trained on the clean binary images only; labels are never used as training targets.
 
 ## Files
 
