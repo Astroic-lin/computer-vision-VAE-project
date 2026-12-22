@@ -1,4 +1,4 @@
-# CS4186 Binary MNIST VAE
+# Binary MNIST VAE
 
 This project tests whether Gaussian smoothing helps a variational autoencoder (VAE) reconstruct noisy MNIST digits. It also uses the same trained model to generate new images and interpolate between two digits.
 
